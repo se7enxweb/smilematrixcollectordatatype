@@ -10,6 +10,7 @@ class smileMatrixCollectorDatatypeInfo
     {
         return array( 'Name' => 'smile matrix collector datatype',
                       'Version' => '0.1',
+                      'Official status' => 'Approved',
                       'Copyright' => 'Smile',
                       'License'   => '',
                      );
